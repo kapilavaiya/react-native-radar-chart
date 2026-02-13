@@ -1,0 +1,70 @@
+{
+  "name": "react-native-radar-chart",
+  "version": "1.0.0",
+  "description": "React Native radar chart component built with SVG. Perfect for data visualization, skill assessments, performance metrics, and multi-dimensional data display. Highly customizable with TypeScript support.",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/avaiyakapil/react-native-radar-chart.git"
+  },
+  "homepage": "https://github.com/avaiyakapil/react-native-radar-chart#readme",
+  "bugs": {
+    "url": "https://github.com/avaiyakapil/react-native-radar-chart/issues"
+  },
+  "keywords": [
+    "radar",
+    "radar-chart",
+    "radar-graph",
+    "spider-chart",
+    "spider-web-chart",
+    "web-chart",
+    "polar-chart",
+    "polar-graph",
+    "chart",
+    "graph",
+    "data-visualization",
+    "visualization",
+    "data-viz",
+    "react",
+    "react-native",
+    "react-native-radar-chart",
+    "react-native-chart",
+    "react-native-graph",
+    "react-component",
+    "svg",
+    "svg-chart",
+    "multi-dimensional",
+    "skills-chart",
+    "performance-chart",
+    "metrics-chart",
+    "assessment-chart",
+    "comparison-chart",
+    "analytics",
+    "dashboard",
+    "statistics",
+    "mobile",
+    "ios",
+    "android",
+    "expo",
+    "typescript",
+    "ts",
+    "customizable",
+    "animated",
+    "interactive"
+  ],
+  "author": "Kapil Avaiya",
+  "license": "ISC",
+  "peerDependencies": {
+    "react": ">=16.8.0",
+    "react-native": ">=0.59.0",
+    "react-native-svg": ">=9.0.0"
+  }
+}
