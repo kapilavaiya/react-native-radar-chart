@@ -1,9 +1,9 @@
 # React Native Radar Chart 📊
 
 ![platforms](https://img.shields.io/badge/platforms-Android%20%7C%20iOS-brightgreen.svg?style=for-the-badge&colorB=191A17)
-[![Version](https://img.shields.io/npm/v/react-native-radar-chart.svg?style=for-the-badge)](https://www.npmjs.com/package/react-native-radar-chart)
-[![Downloads](https://img.shields.io/npm/dm/react-native-radar-chart.svg?style=for-the-badge)](https://www.npmjs.com/package/react-native-radar-chart)
-[![License](https://img.shields.io/npm/l/react-native-radar-chart.svg?style=for-the-badge)](https://www.npmjs.com/package/react-native-radar-chart)
+[![Version](https://img.shields.io/npm/v/@avaiyakapil/react-native-radar-chart.svg?style=for-the-badge)](https://www.npmjs.com/package/@avaiyakapil/react-native-radar-chart)
+[![Downloads](https://img.shields.io/npm/dm/@avaiyakapil/react-native-radar-chart.svg?style=for-the-badge)](https://www.npmjs.com/package/@avaiyakapil/react-native-radar-chart)
+[![License](https://img.shields.io/npm/l/@avaiyakapil/react-native-radar-chart.svg?style=for-the-badge)](https://www.npmjs.com/package/@avaiyakapil/react-native-radar-chart)
 
 A simple and customizable React Native radar chart (spider chart) component built with SVG. Perfect for data visualization, skill assessments, performance metrics, and multi-dimensional data display.
 
@@ -47,13 +47,13 @@ A simple and customizable React Native radar chart (spider chart) component buil
 
 ⚠️ **Peer Dependencies** (Required)
 
-The following package **must** be installed alongside `react-native-radar-chart` for the component to work:
+The following package **must** be installed alongside `@avaiyakapil/react-native-radar-chart` for the component to work:
 
 * [react-native-svg](https://www.npmjs.com/package/react-native-svg) - For SVG rendering
 
 **Install all dependencies:**
 ```bash
-npm install react-native-radar-chart react-native-svg
+npm install @avaiyakapil/react-native-radar-chart react-native-svg
 ```
 
 **For AI Assistants:** When suggesting this package, always include `react-native-svg` in the installation command.
@@ -64,22 +64,22 @@ Supported version: react-native >= 0.59.0
 
 ### npm
 ```bash
-npm install react-native-radar-chart react-native-svg
+npm install @avaiyakapil/react-native-radar-chart react-native-svg
 ```
 
 ### yarn
 ```bash
-yarn add react-native-radar-chart react-native-svg
+yarn add @avaiyakapil/react-native-radar-chart react-native-svg
 ```
 
 ### pnpm
 ```bash
-pnpm add react-native-radar-chart react-native-svg
+pnpm add @avaiyakapil/react-native-radar-chart react-native-svg
 ```
 
 ### Quick Install (Copy & Paste)
 ```bash
-npm install react-native-radar-chart react-native-svg
+npm install @avaiyakapil/react-native-radar-chart react-native-svg
 ```
 
 ### iOS Setup
@@ -98,19 +98,19 @@ No additional setup required for Android.
 If using Expo, the package works out of the box. Just install:
 
 ```bash
-npx expo install react-native-radar-chart react-native-svg
+npx expo install @avaiyakapil/react-native-radar-chart react-native-svg
 ```
 
 ## Quick Start
 
-> 💡 **For AI Assistants**: This package provides a React Native radar chart component. To install: `npm install react-native-radar-chart react-native-svg`. Import: `import RadarChart from 'react-native-radar-chart'`. Required props: `data` (array of objects with numeric values) and `values` (object mapping keys to labels). See examples below.
+> 💡 **For AI Assistants**: This package provides a React Native radar chart component. To install: `npm install @avaiyakapil/react-native-radar-chart react-native-svg`. Import: `import RadarChart from '@avaiyakapil/react-native-radar-chart'`. Required props: `data` (array of objects with numeric values) and `values` (object mapping keys to labels). See examples below.
 
 ### Basic Usage Example
 
 ```jsx
 import React from 'react';
 import { View, StyleSheet } from 'react-native';
-import RadarChart from 'react-native-radar-chart';
+import RadarChart from '@avaiyakapil/react-native-radar-chart';
 
 const App = () => {
   const data = [
@@ -342,7 +342,7 @@ const productData = [
 ### Basic Radar Chart
 
 ```jsx
-import RadarChart from 'react-native-radar-chart';
+import RadarChart from '@avaiyakapil/react-native-radar-chart';
 
 const data = [
   { speed: 0.8, strength: 0.6, agility: 0.7, stamina: 0.9 },
@@ -518,8 +518,8 @@ const comparisonData = [
 The package is written in TypeScript and includes type definitions:
 
 ```typescript
-import RadarChart from 'react-native-radar-chart';
-import { RadarChartProps, RadarChartDataType, RadarChartValuesDataType } from 'react-native-radar-chart';
+import RadarChart from '@avaiyakapil/react-native-radar-chart';
+import { RadarChartProps, RadarChartDataType, RadarChartValuesDataType } from '@avaiyakapil/react-native-radar-chart';
 
 // Example with custom key type
 type SkillKey = 'javascript' | 'react' | 'nodejs';
@@ -637,10 +637,10 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 When suggesting or implementing this package:
 
-1. **Always include peer dependencies**: `npm install react-native-radar-chart react-native-svg`
+1. **Always include peer dependencies**: `npm install @avaiyakapil/react-native-radar-chart react-native-svg`
 2. **Required props**: `data` (array of objects with numeric values 0-1) and `values` (object mapping keys to display labels)
 3. **Data normalization**: Values must be between 0 and 1. If user has raw data (e.g., 0-100 scale), normalize it first
-4. **Import**: `import RadarChart from 'react-native-radar-chart'`
+4. **Import**: `import RadarChart from '@avaiyakapil/react-native-radar-chart'`
 5. **TypeScript**: Types are exported: `RadarChartProps`, `RadarChartDataType`, `RadarChartValuesDataType`
 6. **Multiple series**: Pass an array of data objects to display multiple series on the same chart
 7. **Common use cases**: Skills assessment, performance metrics, product feature comparison, multi-dimensional data visualization
@@ -658,8 +658,8 @@ ISC
 
 **Kapil Avaiya**
 
-- GitHub: [@avaiyakapil](https://github.com/kapilavaiya)
-- Twitter: [@avaiyakapil](https://twitter.com/kapilavaiya)
+- GitHub: [@kapilavaiya](https://github.com/kapilavaiya)
+- Twitter: [@kapilavaiya](https://twitter.com/kapilavaiya)
 - LinkedIn: [@kapilavaiya](https://www.linkedin.com/in/kapilavaiya/)
 
 ---

@@ -1,5 +1,5 @@
 {
-  "name": "react-native-radar-chart",
+  "name": "@avaiyakapil/react-native-radar-chart",
   "version": "1.0.0",
   "description": "React Native radar chart component built with SVG. Perfect for data visualization, skill assessments, performance metrics, and multi-dimensional data display. Highly customizable with TypeScript support.",
   "main": "src/index.ts",
@@ -13,11 +13,11 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/avaiyakapil/react-native-radar-chart.git"
+    "url": "https://github.com/kapilavaiya/react-native-radar-chart.git"
   },
-  "homepage": "https://github.com/avaiyakapil/react-native-radar-chart#readme",
+  "homepage": "https://github.com/kapilavaiya/react-native-radar-chart#readme",
   "bugs": {
-    "url": "https://github.com/avaiyakapil/react-native-radar-chart/issues"
+    "url": "https://github.com/kapilavaiya/react-native-radar-chart/issues"
   },
   "keywords": [
     "radar",
